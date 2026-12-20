@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SASO STUDIO | Pakistani Lawn</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fffaf7;color:#493b37}
+header{text-align:center;padding:24px 12px;background:#f4e6e2}
+.logo{font-size:36px;letter-spacing:7px}
+.tagline{font-size:11px;letter-spacing:3px;margin-top:8px}
+nav{display:flex;justify-content:center;gap:24px;padding:16px;flex-wrap:wrap;background:white}
+nav a{color:#493b37;text-decoration:none;font-size:13px}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(#f6e8e3,#fffaf7)}
+.hero p{letter-spacing:4px;font-size:12px}
+.hero h1{font-size:42px;margin:20px 0}
+.hero button,.order{background:#9c716d;color:white;border:0;padding:13px 24px;cursor:pointer;text-decoration:none;display:inline-block;margin-top:20px}
+section{padding:45px 18px;text-align:center}
+h2{font-size:27px;margin-bottom:12px}
+.intro{font-size:14px;color:#88736e}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px;text-align:left}
+.product img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#eee}
+.product h3{font-size:16px;margin-top:10px}
+.price{margin-top:7px;color:#98706a}
+.order{padding:10px 14px;font-size:12px;margin-top:10px}
+.about{background:#f4e8e4;line-height:1.8}
+footer{text-align:center;background:#493b37;color:white;padding:30px 15px;line-height:2}
+@media(min-width:700px){.products{grid-template-columns:repeat(3,1fr);max-width:1000px;margin:30px auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SASO STUDIO</div>
+<div class="tagline">PAKISTANI LAWN COLLECTION</div>
+</header>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#shop">SHOP</a>
+<a href="#about">OUR STORY</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+<div class="hero" id="home">
+<p>AN ELEGANCE OF TRADITION</p>
+<h1>Wear Your Elegance.</h1>
+<p>Discover beautiful Pakistani lawn collections.</p>
+<button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">EXPLORE COLLECTION</button>
+</div>
+
+<section id="shop">
+<h2>Our Collection</h2>
+<p class="intro">Discover your favourite styles.</p>
+
+<div class="products">
+<div class="product">
+<img src="https://placehold.co/600x800/f2e3df/755b55?text=Your+Dress+Photo" alt="Pakistani lawn dress">
+<h3>Elegant Lawn Suit 01</h3>
+<p class="price">₹1,499</p>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20to%20order%20Elegant%20Lawn%20Suit%2001">ORDER ON WHATSAPP</a>
+</div>
+
+<div class="product">
+<img src="https://placehold.co/600x800/eee2d8/755b55?text=Your+Dress+Photo" alt="Pakistani lawn dress">
+<h3>Floral Lawn Suit 02</h3>
+<p class="price">₹1,699</p>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20to%20order%20Floral%20Lawn%20Suit%2002">ORDER ON WHATSAPP</a>
+</div>
+
+<div class="product">
+<img src="https://placehold.co/600x800/e9dedb/755b55?text=Your+Dress+Photo" alt="Pakistani lawn dress">
+<h3>Premium Lawn Suit 03</h3>
+<p class="price">₹1,899</p>
+<a class="order" href="https://wa.me/91YOURNUMBER?text=I%20want%20to%20order%20Premium%20Lawn%20Suit%2003">ORDER ON WHATSAPP</a>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>Our Story</h2>
+<p>SASO STUDIO is a boutique founded by two sisters, bringing together elegance, beautiful designs and a love for Pakistani fashion.</p>
+</section>
+
+<footer id="contact">
+<h2>SASO STUDIO</h2>
+<p>Elegance in Every Thread.</p>
+<p>For orders and enquiries, contact us on WhatsApp.</p>
+<p>© 2026 SASO STUDIO. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
+
